@@ -40,7 +40,16 @@ if ($name === '' || strlen($name) > 160 || strlen($email) > 254
 }
 
 $locations = ['delhi-ncr' => 'Delhi NCR', 'noida' => 'Noida', 'gurugram' => 'Gurugram', 'faridabad' => 'Faridabad', 'india' => 'India'];
-$intents = ['callback' => 'Callback', 'quote' => 'Free quote', 'plan' => 'PR plan', 'office-enquiry' => 'Contact form'];
+$intents = [
+    'callback' => 'Callback',
+    'quote' => 'Free quote',
+    'plan' => 'PR plan',
+    'office-enquiry' => 'Contact form',
+    'consultation' => 'Free PR consultation',
+    'quick-quote' => 'Quick PR quote',
+    'direct-contact' => 'Contact us now',
+    'schedule-call' => 'Schedule a PR call',
+];
 $location = $locations[field('landing_location') ?: 'delhi-ncr'] ?? null;
 $intent = $intents[field('enquiry_intent')] ?? null;
 $service = field('service_interest');

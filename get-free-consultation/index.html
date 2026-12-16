@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a Free PR Consultation | Twenty7 Inc.</title>
+  <meta name="description" content="Tell us what you want to achieve. Our PR team will discuss your goals and suggest where to start.">
+  <link rel="stylesheet" href="/ad/sitelink.css">
+  <script src="/ad/sitelink-form.js" defer></script>
+</head>
+<body>
+  <main class="sitelink">
+    <div class="sitelink-copy">
+      <h1>Get a Free PR Consultation</h1>
+      <p>Tell us what you want to achieve. Our PR team will discuss your goals and suggest where to start.</p>
+    </div>
+    <div class="sitelink-card">
+      <form class="lead-form" id="sitelink-form" method="post" action="/ad/enquiry.php">
+        <input type="hidden" name="website" value="">
+        <p class="form-status" role="status" hidden></p>
+        <input type="hidden" name="enquiry_intent" value="consultation">
+        <div class="fields">
+          <label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Work email <input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+          <label>Phone number <input type="tel" name="phone" autocomplete="tel" minlength="7" maxlength="24" pattern="(?=(?:[^0-9]*[0-9]){7,})[+0-9\(\)\s\-]{7,24}" required placeholder="+91"></label>
+          <label>Company Name <input name="company" autocomplete="organization" required pattern=".*\S.*" placeholder="Your company name"></label>
+        </div>
+        <button class="button primary" type="submit">Request Free Consultation</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f7f1ef; color: #141414; font-family: Arial, sans-serif }
+.sitelink { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,430px); align-items: center; gap: clamp(24px,7vw,96px); min-height: 100svh; width: min(1100px, calc(100% - 48px)); margin: auto; padding-block: 36px }
+h1 { margin: 0; max-width: 13ch; font-size: clamp(2.35rem,5.8vw,5.1rem); line-height: 1; letter-spacing: -.06em; text-wrap: balance }
+.sitelink-copy::before { content: ""; display: block; width: 48px; height: 5px; margin-bottom: 17px; background: #bd0d0d }
+.sitelink-copy p { max-width: 43ch; margin: 17px 0 0; color: #514747; font-size: clamp(1rem,1.8vw,1.2rem); line-height: 1.55 }
+.sitelink-card { padding: clamp(18px,3vw,30px); background: #fff; border: 1px solid #e7d9d6; border-top: 5px solid #bd0d0d; border-radius: 12px; box-shadow: 0 13px 34px #23121212 }
+.fields { display: grid; gap: 13px }
+label { display: grid; gap: 5px; font-size: .9rem; font-weight: 700 }
+input { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid #cfc7c6; border-radius: 5px; background: #fff; color: #141414; font: 1rem Arial,sans-serif }
+button { width: 100%; min-height: 48px; margin-top: 16px; padding: 10px 14px; border: 0; border-radius: 6px; background: #bd0d0d; color: #fff; font: 700 1rem Arial,sans-serif; cursor: pointer }
+button:hover { background: #9d0808 }
+button:disabled { opacity: .72; cursor: wait }
+:focus-visible { outline: 2px solid #141414; outline-offset: 3px }
+.form-status { margin: 0 0 12px; color: #951010; line-height: 1.4 }
+@media (max-width: 700px) {
+  .sitelink { grid-template-columns: minmax(0,1fr); align-content: start; width: min(520px,calc(100% - 32px)); padding-block: 28px }
+}
