@@ -1,6 +1,30 @@
 * { box-sizing: border-box }
-body { margin: 0; background: #f7f1ef; color: #141414; font-family: Arial, sans-serif }
-.sitelink { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,430px); align-items: center; gap: clamp(24px,7vw,96px); min-height: 100svh; width: min(1100px, calc(100% - 48px)); margin: auto; padding-block: 36px }
+body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; background: #f7f1ef; color: #141414; font-family: Arial, sans-serif }
+
+.sitelink-header { background: #fff; border-top: 4px solid #bd0d0d; border-bottom: 1px solid #e7d9d6 }
+.sitelink-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(1100px, calc(100% - 48px));
+  margin-inline: auto;
+  padding-block: 10px;
+}
+.sitelink-header img { display: block; width: clamp(112px, 15vw, 156px); height: auto }
+.sitelink-call {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 16px;
+  border-radius: 6px;
+  background: #141414;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.sitelink-call:hover { background: #bd0d0d }
+.sitelink { flex: 1; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,430px); align-items: center; gap: clamp(24px,7vw,96px); width: min(1100px, calc(100% - 48px)); margin: auto; padding-block: 36px }
 h1 { margin: 0; max-width: 13ch; font-size: clamp(2.35rem,5.8vw,5.1rem); line-height: 1; letter-spacing: -.06em; text-wrap: balance }
 .sitelink-copy::before { content: ""; display: block; width: 48px; height: 5px; margin-bottom: 17px; background: #bd0d0d }
 .sitelink-copy p { max-width: 43ch; margin: 17px 0 0; color: #514747; font-size: clamp(1rem,1.8vw,1.2rem); line-height: 1.55 }
@@ -14,5 +38,6 @@ button:disabled { opacity: .72; cursor: wait }
 :focus-visible { outline: 2px solid #141414; outline-offset: 3px }
 .form-status { margin: 0 0 12px; color: #951010; line-height: 1.4 }
 @media (max-width: 700px) {
+  .sitelink-header-inner { width: min(520px, calc(100% - 32px)) }
   .sitelink { grid-template-columns: minmax(0,1fr); align-content: start; width: min(520px,calc(100% - 32px)); padding-block: 28px }
 }
